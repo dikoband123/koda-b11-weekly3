@@ -1,0 +1,39 @@
+:root {
+	--color-bg: #2C3639F7;
+	--color-bg-dark: #20282A;
+	--color-surface: #3F4E4F;
+	--color-surface-muted: #4B4842;
+	--color-primary: #A27B5C;
+	--color-primary-soft: #A27B5C29;
+	--color-primary-border: #A27B5C70;
+	--color-cream: #DCD7C9;
+	--color-cream-light: #D9C8B5;
+	--color-cream-soft: #DCD7C90F;
+	--color-cream-muted: #DCD7C914;
+	--color-cream-border: #DCD7C947;
+	--color-border-subtle: #DCD7C929;
+	--color-border-dark: #2C363929;
+	--color-border-outline: #C9C2B3;
+	--color-text-muted: #C1C4BC;
+	--color-text-soft: #9DA5A0;
+	--color-text-body: #4E5B5B;
+	--color-text-dark: #2C3639;
+	--color-on-primary: #20282A;
+
+	--font-display: "Baloo 2", sans-serif;
+	--font-baloo2: "Baloo 2", sans-serif;
+	--font-space: "Space Grotesk", sans-serif;
+
+	--radius-pill: 999px;
+	--radius-md: 14px;
+	--radius-lg: 20px;
+
+	--space-xs: 4px;
+	--space-sm: 8px;
+	--space-md: 16px;
+	--space-lg: 24px;
+	--space-xl: 32px;
+
+	--page-gutter: 42.5px;
+	--card-gutter: 42px;
+}
