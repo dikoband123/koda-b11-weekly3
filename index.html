@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<link rel="stylesheet" href="styles/style.css">
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link
+		href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400..800&family=Space+Grotesk:wght@300..700&display=swap"
+		rel="stylesheet">
+	<title>CinePop - KODACADEMY</title>
+</head>
+
+<body>
+	<header class="site-header">
+		<div class="brand">
+			<div class="brand-logo"><img src="assets/logo.svg" alt="CinePop logo"></div>
+			<p class="brand-name"><b>Cine<span class="brand-accent">Pop</span></b></p>
+		</div>
+		<nav class="nav">
+			<div class="nav-item nav-item-pill">
+				<img src="assets/logo2.svg" alt="Movie screen icon">
+				<p class="nav-label nav-label-accent"><b>Now Showing</b></p>
+			</div>
+			<div class="nav-item">
+				<img src="assets/search-logo.svg" alt="Glass icon">
+				<p class="nav-label nav-label-muted"><b>Search movies</b></p>
+			</div>
+			<a class="nav-item" href="login.html">
+				<img src="assets/login-logo.svg" alt="Log in icon">
+				<p class="nav-label nav-label-strong">Log in</p>
+			</a>
+			<div class="nav-item nav-item-primary">
+				<img src="assets/signup-logo.svg" alt="Sign-up icon">
+				<p class="nav-label nav-label-dark nav-label-strong">Sign up</p>
+			</div>
+		</nav>
+	</header>
+
+	<main class="main">
+		<section class="hero">
+			<div class="hero-content">
+				<div class="eyebrow">
+					<img src="assets/logo2.svg" alt="Movie screen icon">
+					<p class="eyebrow-label">NOW SHOWING IN TOWN</p>
+				</div>
+				<p class="hero-title">Big screen. Bigger <span class="text-accent">popcorn.</span></p>
+				<p class="hero-description">
+					Pick tonight's movie, choose your favorite seat from a live
+					seat map, and walk in with a ticket that's already in your
+					pocket.
+				</p>
+				<div class="hero-actions">
+					<button class="button button-large button-primary" type="button">
+						<img class="button-icon" src="assets/play-icon.svg" alt="Play icon">Browse movies
+					</button>
+					<button class="button button-large button-outline" type="button">
+						<img class="button-icon" src="assets/label-icon.svg" alt="Label icon"><b>How it works</b>
+					</button>
+				</div>
+				<div class="hero-stats">
+					<div class="stat">
+						<p class="stat-value">50</p>
+						<p class="stat-label">movies on the marquee</p>
+					</div>
+					<div class="stat">
+						<p class="stat-value">38</p>
+						<p class="stat-label">upcoming showtimes</p>
+					</div>
+					<div class="stat">
+						<p class="stat-value">2</p>
+						<p class="stat-label">screens ready</p>
+					</div>
+				</div>
+			</div>
+			<div class="hero-posters">
+				<img class="hero-star hero-star-top-left" src="assets/brown-star-icon.svg" alt="">
+				<img class="hero-star hero-star-bottom-right" src="assets/white-star-icon.svg" alt="">
+				<article class="poster">
+					<p class="badge">PG-13</p>
+					<img class="poster-image" src="images/movie-1.jpg" alt="Poster of Dune: Part Three">
+					<p class="poster-title">Dune: Part Three</p>
+					<p class="poster-duration"><img src="assets/time-icon.svg" alt=""> 2h 31m</p>
+				</article>
+				<article class="poster poster-tilt-right">
+					<p class="badge">PG-13</p>
+					<img class="poster-image" src="images/movie-2.jpg" alt="Poster of Project Hail Mary">
+					<p class="poster-title">Project Hail Mary</p>
+					<p class="poster-duration"><img src="assets/time-icon.svg" alt=""> 2h 37m</p>
+				</article>
+				<article class="poster poster-tilt-left">
+					<p class="badge">PG-13</p>
+					<img class="poster-image" src="images/movie-3.jpg" alt="Poster of Avengers: Doomdays">
+					<p class="poster-title">Avengers: Doomdays</p>
+					<p class="poster-duration"><img src="assets/time-icon.svg" alt=""> 2h 32m</p>
+				</article>
+			</div>
+		</section>
+
+		<section class="steps">
+			<p class="section-title">Three taps to showtimes</p>
+			<p class="section-subtitle">No queues, no printing, no stress.</p>
+			<div class="steps-list">
+				<div class="step-card">
+					<div class="icon-box"><img src="assets/search-logo-2.svg" alt=""></div>
+					<p class="step-card-title">Find your film</p>
+					<p class="step-card-description">
+						Browse what's showing, filter by genre, and
+						open a movie page to see every upcoming
+						showtime.
+					</p>
+				</div>
+				<div class="step-card">
+					<div class="icon-box"><img src="assets/seats-logo.svg" alt=""></div>
+					<p class="step-card-title">Pick your seats</p>
+					<p class="step-card-description">
+						Choose a showtime, then tap seats on the
+						studio map. Taken seats are blocked in real
+						time.
+					</p>
+				</div>
+				<div class="step-card">
+					<div class="icon-box"><img src="assets/ticket-logo.svg" alt=""></div>
+					<p class="step-card-title">Show your ticket</p>
+					<p class="step-card-description">
+						Apply a promo code, confirm your booking,
+						and keep the digital ticket in My Tickets.
+					</p>
+				</div>
+			</div>
+		</section>
+
+		<section class="now-showing">
+			<p class="section-title">Now Showing</p>
+			<div class="now-showing-header">
+				<p class="section-subtitle">Fresh picks on the marquee. Tap a movie for details and showtimes.</p>
+				<p class="filter-button">
+					<img class="filter-button-icon" src="assets/filter.svg" alt=""> Show all movies
+				</p>
+			</div>
+			<div class="movie-list">
+				<article class="movie-card">
+					<img class="movie-card-poster" src="images/movie-3.jpg" alt="Poster of Avenger: Doomsday">
+					<p class="badge">PG-13</p>
+					<p class="movie-card-schedule">
+						<img src="assets/time-icon.svg" alt=""> Next Tue, 22 Dec
+					</p>
+					<div class="movie-card-genres">
+						<p class="genre-tag genre-tag-sci-fi">
+							<img src="assets/sci-fi.svg" alt=""> Sci-Fi
+						</p>
+						<p class="genre-tag genre-tag-action">
+							<img src="assets/action.svg" alt=""> Action
+						</p>
+						<p class="genre-tag genre-tag-more">
+							+1
+						</p>
+					</div>
+					<p class="movie-card-title">Avenger: Doomsday</p>
+					<p class="movie-card-duration"><img src="assets/time-icon-2.svg" alt=""> 2h 32m</p>
+					<p class="movie-card-description">
+						Beloved heroes from three distinct
+						universes are set on a deadly collision
+						course and face an existential threat…
+					</p>
+					<div class="movie-card-footer">
+						<div class="movie-card-pricing">
+							<p class="movie-card-price-label">FROM</p>
+							<p class="movie-card-price">Rp 40.000</p>
+						</div>
+						<button class="button button-ticket" type="button">
+							Get tickets <img class="button-arrow" src="assets/arrow.svg" alt="">
+						</button>
+					</div>
+				</article>
+				<article class="movie-card">
+					<img class="movie-card-poster" src="images/movie-1.jpg" alt="Poster of Dune: Part Three">
+					<p class="badge">PG-13</p>
+					<p class="movie-card-schedule">
+						<img src="assets/time-icon.svg" alt=""> Next Tue, 22 Dec
+					</p>
+					<div class="movie-card-genres">
+						<p class="genre-tag genre-tag-sci-fi">
+							<img src="assets/sci-fi.svg" alt=""> Sci-Fi
+						</p>
+						<p class="genre-tag genre-tag-adventure">
+							<img src="assets/adventure.svg" alt=""> Adventure
+						</p>
+					</div>
+					<p class="movie-card-title">Dune: Part Three</p>
+					<p class="movie-card-duration"><img src="assets/time-icon-2.svg" alt=""> 2h 31m</p>
+					<p class="movie-card-description">
+						Nearly two decades after he seized
+						control of the Imperium, Paul Atreides
+						is now a ruthless Emperor, and must…
+					</p>
+					<div class="movie-card-footer">
+						<div class="movie-card-pricing">
+							<p class="movie-card-price-label">FROM</p>
+							<p class="movie-card-price">Rp 40.000</p>
+						</div>
+						<button class="button button-ticket" type="button">
+							Get tickets <img class="button-arrow" src="assets/arrow.svg" alt="">
+						</button>
+					</div>
+				</article>
+				<article class="movie-card">
+					<img class="movie-card-poster" src="images/movie-4.jpg" alt="Poster of Spider-Man: Brand New Day">
+					<p class="badge">PG-13</p>
+					<p class="movie-card-schedule">
+						<img src="assets/time-icon.svg" alt=""> No showtimes yet
+					</p>
+					<div class="movie-card-genres">
+						<p class="genre-tag genre-tag-sci-fi">
+							<img src="assets/sci-fi.svg" alt=""> Sci-Fi
+						</p>
+						<p class="genre-tag genre-tag-action">
+							<img src="assets/action.svg" alt=""> Action
+						</p>
+						<p class="genre-tag genre-tag-more">
+							+1
+						</p>
+					</div>
+					<p class="movie-card-title">Spider-Man: Brand New Day</p>
+					<p class="movie-card-duration"><img src="assets/time-icon-2.svg" alt=""> 2h 25m</p>
+					<p class="movie-card-description">
+						Fighting crime full-time as Spider-Man
+						in a world that doesn't remember
+						him-and the pressure of seeing his old
+					</p>
+					<div class="movie-card-footer">
+						<div class="movie-card-pricing">
+							<p class="movie-card-price-label">FROM</p>
+							<p class="movie-card-price">-</p>
+						</div>
+						<button class="button button-ticket" type="button">
+							Get tickets <img class="button-arrow" src="assets/arrow.svg" alt="">
+						</button>
+					</div>
+				</article>
+				<article class="movie-card">
+					<img class="movie-card-poster" src="images/movie-2.jpg" alt="Poster of Project Hail Mary">
+					<p class="badge">PG-13</p>
+					<p class="movie-card-schedule">
+						<img src="assets/time-icon.svg" alt=""> Next Thu, 22 Dec
+					</p>
+					<div class="movie-card-genres">
+						<p class="genre-tag genre-tag-sci-fi">
+							<img src="assets/sci-fi.svg" alt=""> Sci-Fi
+						</p>
+						<p class="genre-tag genre-tag-action">
+							<img src="assets/action.svg" alt=""> Adventure
+						</p>
+						<p class="genre-tag genre-tag-more">
+							+1
+						</p>
+					</div>
+					<p class="movie-card-title">Project Hail Mary</p>
+					<p class="movie-card-duration"><img src="assets/time-icon-2.svg" alt=""> 2h 37m</p>
+					<p class="movie-card-description">
+						Science teacher Ryland Grace wakes
+						up on a spaceship light years from
+						home with no recollection of who he…
+					</p>
+					<div class="movie-card-footer">
+						<div class="movie-card-pricing">
+							<p class="movie-card-price-label">FROM</p>
+							<p class="movie-card-price">Rp 50.000</p>
+						</div>
+						<button class="button button-ticket" type="button">
+							Get tickets <img class="button-arrow" src="assets/arrow.svg" alt="">
+						</button>
+					</div>
+				</article>
+			</div>
+		</section>
+	</main>
+
+	<footer class="site-footer">
+		<div class="site-footer-inner">
+			<div class="site-footer-about">
+				<div class="brand brand-footer">
+					<div class="brand-logo"><img src="assets/logo.svg" alt="CinePop logo"></div>
+					<p class="brand-name"><b>Cine<span class="brand-accent">Pop</span></b></p>
+				</div>
+				<p class="site-footer-description">
+					Pick tonight's movie, choose your seat, and walk in
+					with a ticket already in your pocket.
+				</p>
+			</div>
+			<div class="site-footer-links">
+				<div class="footer-column">
+					<p class="footer-column-title">EXPLORE</p>
+					<div class="footer-column-links">
+						<p>Now Showing</p>
+						<p>Browse all movies</p>
+						<p>Log in</p>
+						<p>Sign up</p>
+					</div>
+				</div>
+				<div class="footer-column">
+					<p class="footer-column-title">BOX OFFICE</p>
+					<div class="footer-column-links">
+						<p>Admin panel</p>
+						<p>Schedules</p>
+					</div>
+				</div>
+			</div>
+		</div>
+		<p class="site-footer-copyright">© 2026 CinePop.</p>
+	</footer>
+</body>
+
+</html>
